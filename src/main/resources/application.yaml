@@ -1,0 +1,6 @@
+logging.level:
+  org.springframework.jdbc.core: trace
+
+spring:
+  application:
+    name: spring-data-jdbc
